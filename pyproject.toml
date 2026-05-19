@@ -1,0 +1,6 @@
+[project]
+name = "jsample-cli"
+version = "0.1.0"
+description = "Seeded JSONL sampling and splitting with label balance reports"
+authors = [{ name = "rahcb" }]
+requires-python = ">=3.10"
