@@ -12,4 +12,5 @@ negative            229 45.80% ###########
 ```
 
 Splits use `--valid-ratio` and `--test-ratio`, applied after sampling.
+Records without the label field are counted as `<missing>`.
 Run the tests with `python -m unittest discover -s tests`.
